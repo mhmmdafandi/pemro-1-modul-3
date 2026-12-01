@@ -15,9 +15,5 @@ int main(){
     }else{
         printf("%02d:%02d:%02d", hasil_jam, hasil_menit, hasil_detik);
     }
-
-    
-
-
     return 0;
 }
