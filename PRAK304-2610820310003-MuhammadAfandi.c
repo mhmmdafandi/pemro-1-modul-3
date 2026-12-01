@@ -17,11 +17,11 @@ int main(){
     else if(input > 10 && input < 20){
         printf("Belasan");
     }
-    else if(input >= 20 && input < 99){
+    else if(input >= 20 && input < 100){
         printf("Puluhan");
     }
     else{
-        printf("Anda Menginput Melebihi Bilangan");
+        printf("Anda Menginput Melebihi Limit Bilangan");
     }
 
     return 0;
